@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Check out my free utility tool: https://onlinetallycountertool.com 
+it helps with easy one click counting, multiple counters, settings goals, offline use after loading,and exporting counts as CSV
